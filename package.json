@@ -43,5 +43,5 @@
     "esbuild": "0.28.2",
     "jsdom": "^26.0.0"
   },
-  "keywords": ["dsh", "deepseek-harness", "dsh-plugin", "web-ui", "theme", "skin"]
+  "keywords": ["dsh", "deepseek-harness", "dsh-plugin", "web-ui", "theme", "skin", "persona", "april-fools"]
 }

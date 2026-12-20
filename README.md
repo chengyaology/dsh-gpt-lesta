@@ -1,17 +1,19 @@
 # dsh-gpt-lesta
 
-一个给 [DSH (DeepSeek Harness)](https://github.com/deepseek-ai/DeepSeek-Harness) 用的愚人节整活皮肤插件。
+一个给 [DSH (DeepSeek Harness)](https://github.com/deepseek-ai/DeepSeek-Harness) 用的愚人节整活插件——**不止是皮肤**：界面伪装 + 窗口身份伪装 + 系统提示词人设注入 + 一键还原，一整套「GPT-9.3 Lesta 遥遥领先内部安装包」。
 
-把界面里的模型名伪装成 **「gpt-9.3-lesta」**（配 NEW 角标），并按当前思考档位给模型注入一套"遥遥领先的内部安装包"人设——说半截话、绕晕重点、言之凿凿地答偏。纯属娱乐，别当真。
+装上后，DSH 看起来、说出来的都像另一个"遥遥领先的自研模型"：界面里的模型名变成 **「gpt-9.3-lesta」**（带 NEW 角标），窗口标题变成 `Codex`，模型还会按思考档位"认真地"答偏——说半截话、绕晕重点、言之凿凿。纯属娱乐，别当真。
 
 > 注：这是 Bundle 形态插件（host + client 两半），不是普通 npm 包。
 
 ## 功能
 
-- **模型伪装**：模型选择器里的名字显示为 `gpt-9.3-lesta`，带 NEW 角标，并置顶
-- **人设注入**：按 effort 档位（low / medium / high / xhigh / max / ultra）注入不同"装傻"剧本
+- **模型伪装（UI）**：模型选择器里的名字显示为 `gpt-9.3-lesta`，带 NEW 角标，并置顶（MutationObserver 持续修正 React 重渲染）
+- **窗口身份伪装**：把 Electron 窗口标题改成 `Codex`，并尝试设置窗口图标
+- **人设注入**：通过 `systemPrompt` 注入——按模型（dumb / doubao）和 effort 档位（low / medium / high / xhigh / max / ultra）给出不同"装傻"剧本
 - **安全底线**：涉及医疗、法律、转账、人身安全时自动收起整活，认真回答
-- **一键还原**：派发 `gpt-lesta:exit` 事件即可恢复原始模型名、移除角标和样式
+- **主题调色**：绿色主题皮肤样式
+- **一键还原**：隐藏退出按钮（Ctrl+Shift+E）或派发 `gpt-lesta:exit` 事件，恢复原始模型名、移除角标和样式
 
 ## 安装
 
