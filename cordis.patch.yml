@@ -1,0 +1,4 @@
+# GPT-9.3 Lesta 主题皮肤 bundle patch: inserts its dsh.client row into the web roster.
+- insert:
+    - id: ui-skin-gpt-lesta
+      name: 'dsh-gpt-lesta'

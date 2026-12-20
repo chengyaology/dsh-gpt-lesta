@@ -1,0 +1,11 @@
+{
+  "id": "gpt-lesta",
+  "name": "gpt-9.3-lesta内部安装包",
+  "tagline": "遥遥领先的自研大模型",
+  "accent": "#10a37f",
+  "bodyAttr": "data-dsh-gpt-lesta",
+  "package": "dsh-gpt-lesta",
+  "wiring": {
+    "id": "ui-skin-gpt-lesta"
+  }
+}
